@@ -26,10 +26,11 @@ const staffMembers = [
         featured: true
     },
     {
-        name: 'רקל שרף',
-        role: 'מאמנת תנועה שיקומית',
-        description: 'בעלת תואר פיזיותרפיסטית מקולומביה.',
-        img: '/team/raquel.jpeg'
+        name: 'ד"ר ענת קרן',
+        role: 'ריפוי בעיסוק | תפקוד וקוגניציה',
+        description: 'דוקטור לריפוי בעיסוק, מתמחה בתפקוד ובקוגניציה.',
+        img: '/team/anat-keren.jpg',
+        featured: true
     },
     {
         name: 'יהב בן דוד',
@@ -42,6 +43,12 @@ const staffMembers = [
         role: 'מאמנת תנועה שיקומית ודיאטנית קלינית',
         description: '',
         img: '/team/ניצן שלום .jpeg'
+    },
+    {
+        name: 'רקל שרף',
+        role: 'מאמנת תנועה שיקומית',
+        description: 'בעלת תואר פיזיותרפיסטית מקולומביה.',
+        img: '/team/raquel.jpeg'
     },
     {
         name: 'שחר בק',
@@ -174,6 +181,12 @@ const staffMembers = [
         role: 'פיזיותרפיסט מוסמך',
         description: 'מתמחה בזקנה וגרונטולוגיה, רפואה גריאטרית וטיפול נשימתי. מס\' רישיון 10-118757.',
         img: '/team/עלא אבו אלמוהנד.jpeg'
+    },
+    {
+        name: 'יוסף ברנאסי',
+        role: 'פיזיותרפיסט מוסמך',
+        description: 'מספר רישיון 10-205896.',
+        img: null
     }
 ];
 
