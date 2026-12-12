@@ -58,30 +58,28 @@ export default function Services() {
         <div className="services-bottom-grid">
           {/* Text Card */}
           <div className="assuta-card wide-text-card">
-            <h3 className="card-title">ליווי דיגיטלי – חלק מהשיטה שלנו</h3>
+            <h3 className="card-title">אבחון מקיף וממפה יכולות</h3>
             <div className="card-divider"></div>
             <p className="card-desc">
-              במרכז לשיפור התנועה, הליווי לא מסתיים כשהאיש המקצוע יוצא מהבית.
-              כחלק מהשיטה שלנו, כל מטופל או מטופלת מקבלים ליווי דיגיטלי אישי – פעילים+,
-              שנועד לשמור על רצף, ביטחון והתקדמות גם בין המפגשים.
+              האבחון מאפשר לנו למפות את המצב הקיים ואת היכולות הקיימות:
             </p>
-            <p className="card-subtitle">הליווי הדיגיטלי מאפשר:</p>
             <ul className="peilim-list">
-              <li>חיזוק והטמעה של מה שנעשה במפגשים האישיים</li>
-              <li>תזכורת לתרגול היום יומי (מעלה את הסיכוי להתמדה בלמעלה מ-50%)</li>
-              <li>הילדים מעודכנים דרך האפליקציה</li>
-              <li>תחושת מסגרת וליווי – כך שלא נשארים לבד בין המפגשים</li>
+              <li>כוח שריר</li>
+              <li>שיווי משקל סטטי ודינמי</li>
+              <li>יכולות תנועה וטווחי תנועה במפרקים</li>
+              <li>כאבים, מחלות רקע והמצב הרפואי</li>
+              <li>התפקוד ביום־יום</li>
             </ul>
             <p className="card-footer-text">
-              המערכת פשוטה, נגישה, מותאמת במיוחד לגיל השלישי,
-              ומשלימה את העבודה בבית כחלק מתהליך ליווי רציף.
+              כך אנחנו מבינים מה עבד ומה לא עבד עד עכשיו,
+              ואיך אפשר להביא לשיפור במצב התפקודי.
             </p>
             <a href="https://wa.me/972526316060" target="_blank" rel="noopener noreferrer" className="text-link" onClick={() => trackWhatsAppClick('services')}><WhatsAppIcon size={16} /> התחילו עכשיו</a>
           </div>
 
           {/* Image Card */}
           <div className="assuta-card-image">
-            <img src="/פעילים פלוס חדש.png" alt="פעילים פלוס" />
+            <img src="/assessment-progress.webp" alt="אבחון בבית, מפת הגוף ומדד העצמאות לאורך התהליך" />
           </div>
         </div>
       </div>
