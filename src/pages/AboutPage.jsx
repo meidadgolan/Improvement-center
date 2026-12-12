@@ -184,7 +184,7 @@ const staffMembers = [
     {
         name: 'יערה חטיב',
         role: 'פיזיותרפיסטית מוסמכת',
-        description: '',
+        description: 'מספר רישיון 10-178322.',
         img: null
     },
     {
