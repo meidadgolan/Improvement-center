@@ -16,9 +16,9 @@ export default function CtaStrip() {
                     <p>התאמת תוכנית לשיפור התנועה התפקודית בהתאמה אישית</p>
                 </div>
                 <div className="cta-buttons">
-                    <a href="https://wa.me/972526316060?text=היי%2C%20הגעתי%20מהאתר%20ואני%20מעוניין%20לדעת%20עוד%20על%20הערכת%20תפקוד" target="_blank" rel="noopener noreferrer" className="btn btn-secondary" onClick={() => trackWhatsAppClick('cta_strip')}>
+                    <a href="https://wa.me/972526316060?text=היי%2C%20הגעתי%20מהאתר%20ואני%20מעוניין%20לדעת%20עוד%20על%20%D7%90%D7%91%D7%97%D7%95%D7%9F%20%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%99%20%D7%A2%D7%93%20%D7%94%D7%91%D7%99%D7%AA" target="_blank" rel="noopener noreferrer" className="btn btn-secondary" onClick={() => trackWhatsAppClick('cta_strip')}>
                         <WhatsAppIcon size={20} />
-                        לקביעת הערכת תפקוד
+                        לקביעת אבחון ראשוני עד הבית
                     </a>
                 </div>
             </div>

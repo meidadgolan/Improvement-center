@@ -3,7 +3,7 @@ import { trackPhoneClick } from '../utils/analytics';
 
 const mainServices = [
     {
-        title: 'מבדק הערכה מקיף',
+        title: 'אבחון ראשוני עד הבית',
         icon: <Activity size={32} />,
         description: 'המפגש הראשוני – הבסיס לתוכנית ליווי מותאמת אישית',
         details: [
@@ -129,7 +129,7 @@ export default function ServicesPage() {
                     <div>
                         <h3>כל השירותים בבית שלך</h3>
                         <p>
-                            אנחנו מגיעים אליך! כל הטיפולים, ההערכות והאימונים מתבצעים בבית המטופל,
+                            אנחנו מגיעים אליך! כל הטיפולים, האבחונים והאימונים מתבצעים בבית המטופל,
                             בסביבה המוכרת, הנוחה והבטוחה.
                         </p>
                     </div>
@@ -138,7 +138,7 @@ export default function ServicesPage() {
                 {/* CTA */}
                 <div className="cta-section">
                     <h3>רוצים להתחיל?</h3>
-                    <p>המפגש הראשון כולל מבדק הערכה מקיף</p>
+                    <p>המפגש הראשון כולל אבחון ראשוני מקיף</p>
                     <div className="cta-buttons">
                         <a href="tel:052-631-60-60" className="btn btn-secondary cta-call-btn" onClick={() => trackPhoneClick('services_page')}>
                             <Phone size={20} />
