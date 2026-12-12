@@ -29,8 +29,7 @@ const staffMembers = [
         name: 'ד"ר ענת קרן',
         role: 'ריפוי בעיסוק | תפקוד וקוגניציה',
         description: 'דוקטור לריפוי בעיסוק, מתמחה בתפקוד ובקוגניציה.',
-        img: '/team/anat-keren.jpg',
-        featured: true
+        img: '/team/anat-keren.jpg'
     },
     {
         name: 'יהב בן דוד',
