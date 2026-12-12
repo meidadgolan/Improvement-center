@@ -80,11 +80,11 @@ export default function Hero() {
             <span className="title-line">חוסר שיווי משקל או נפילות?</span>
           </h1>
           <p className="hero-subtitle">
-            פיזיותרפיה ואימון בהתאמה אישית עד הבית!
+            ייתכן ויש לנו את הפתרון עבורכם
           </p>
           <div className="hero-actions">
             <Link to="/contact" className="btn btn-secondary hero-cta">
-              לקביעת אבחון ראשוני
+              אבחון ראשוני עד הבית
             </Link>
           </div>
         </div>
