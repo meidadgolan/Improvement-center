@@ -84,7 +84,7 @@ export default function Hero() {
           </p>
           <div className="hero-actions">
             <Link to="/contact" className="btn btn-secondary hero-cta">
-              לקביעת הערכת ראשונית
+              לקביעת אבחון ראשוני
             </Link>
           </div>
         </div>

@@ -303,7 +303,7 @@ export default function AboutPage() {
                     <p>צרו קשר עוד היום ונתאים לכם תוכנית ליווי אישית</p>
                     <div className="cta-buttons">
                         <Link to="/contact" className="btn btn-secondary cta-main-btn">
-                            דברו איתנו לקביעת הערכת תפקוד
+                            דברו איתנו לקביעת אבחון ראשוני עד הבית
                         </Link>
                     </div>
                 </div>

@@ -1,8 +1,8 @@
 export const WHATSAPP_NUMBER = '972526316060';
 
 export const WHATSAPP_MESSAGES = {
-    general: 'היי, הגעתי מהאתר ואני מעוניין לדעת עוד על הערכת תפקוד',
-    blog: 'היי, הגעתי מהבלוג ואני מעוניין לדעת עוד על הערכת תפקוד',
+    general: 'היי, הגעתי מהאתר ואני מעוניין לדעת עוד על אבחון ראשוני עד הבית',
+    blog: 'היי, הגעתי מהבלוג ואני מעוניין לדעת עוד על אבחון ראשוני עד הבית',
 };
 
 export function getWhatsAppLink(messageKey = 'general') {

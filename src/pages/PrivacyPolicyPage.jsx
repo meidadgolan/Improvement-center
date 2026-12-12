@@ -28,7 +28,7 @@ export default function PrivacyPolicyPage() {
                         <ul>
                             <li>יצירת קשר בעקבות פנייתכם</li>
                             <li>מתן מידע על השירותים שלנו</li>
-                            <li>תיאום פגישות והערכות תפקוד</li>
+                            <li>תיאום פגישות ואבחונים</li>
                             <li>שיפור השירות והחוויה באתר</li>
                         </ul>
                     </section>

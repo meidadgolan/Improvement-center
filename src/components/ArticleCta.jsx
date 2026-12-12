@@ -5,7 +5,7 @@ import { trackWhatsAppClick } from '../utils/analytics';
 export default function ArticleCta() {
     return (
         <div className="article-cta">
-            <h3>מעוניינים בהערכת תפקוד אישית?</h3>
+            <h3>מעוניינים באבחון ראשוני עד הבית?</h3>
             <p>נשמח לתאם מפגש ראשוני בבית, מותאם אישית לצרכים שלכם</p>
             <a
                 href={getWhatsAppLink('blog')}
@@ -15,7 +15,7 @@ export default function ArticleCta() {
                 onClick={() => trackWhatsAppClick('article_cta')}
             >
                 <WhatsAppIcon size={20} />
-                לתיאום מפגש הערכה
+                לתיאום אבחון ראשוני
             </a>
 
             <style>{`
