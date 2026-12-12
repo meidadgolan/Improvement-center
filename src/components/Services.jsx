@@ -79,7 +79,7 @@ export default function Services() {
 
           {/* Image Card */}
           <div className="assuta-card-image">
-            <img src="/assessment-progress.webp" alt="אבחון ראשוני עד הבית, מפת הגוף, מעקב לאורך התהליך וליווי דיגיטלי" />
+            <img src="/assessment-progress.webp" alt="אבחון ראשוני עד הבית, מפת הגוף ומעקב לאורך התהליך" />
           </div>
         </div>
       </div>
