@@ -192,6 +192,12 @@ const staffMembers = [
         role: 'מאמנת תנועה שיקומית',
         description: 'מדריכת שיקום מתקדמת.',
         img: null
+    },
+    {
+        name: 'אילנית לושי',
+        role: 'מאמנת תנועה שיקומית ואחות מוסמכת',
+        description: 'מאמנת כושר מוסמכת.',
+        img: null
     }
 ];
 
