@@ -194,6 +194,12 @@ const staffMembers = [
         img: null
     },
     {
+        name: 'נזיה טורי',
+        role: 'פיזיותרפיסט מוסמך',
+        description: 'מספר רישיון 10-205916.',
+        img: null
+    },
+    {
         name: 'אילנית לושי',
         role: 'מאמנת תנועה שיקומית ואחות מוסמכת',
         description: 'מאמנת כושר מוסמכת.',
